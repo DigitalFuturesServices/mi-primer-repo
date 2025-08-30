@@ -1,0 +1,8 @@
+﻿# Compilación Java / Maven
+target/
+*.class
+*.log
+*.iml
+.idea/
+.vscode/
+.DS_Store
